@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1761274226457,
+      "tag": "0000_moaning_zodiak",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1761392214019,
+      "tag": "0001_perpetual_penance",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1762011146432,
+      "tag": "0002_worried_steve_rogers",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1762033580367,
+      "tag": "0003_condemned_the_twelve",
+      "breakpoints": true
+    }
+  ]
+}
